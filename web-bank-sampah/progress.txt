@@ -1,0 +1,20 @@
+1.sinkron reward dengan akun dasboard
+-logic poin
+-nickname
+
+2.dashboard
+-tampilan persentase sampah pada sirkel
+
+3.menambahkan register.php
+-default akun user
+
+4.transaksi
+-logic pending & approve 
+-terinput ke dasboard
+
+5.profile
+-notifikasi simpan perubahan akun
+
+6.anggota (khusus akun admin)
+-tampilkan anggota
+-kelola anggota

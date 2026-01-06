@@ -1,0 +1,13 @@
+<?php
+$cfg = require __DIR__ . '/config_db.php';
+try {
+    $dsn = "mysql:host={$cfg['db_host']};dbname={$cfg['db_name']};charset={$cfg['db_charset']}";
+    $pdo = new PDO($dsn, $cfg['db_user'], $cfg['db_pass'], [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+    ]);
+} catch (Exception $e) {
+    http_response_code(500);
+    echo "Database connection error: " . htmlspecialchars($e->getMessage());
+    exit;
+}

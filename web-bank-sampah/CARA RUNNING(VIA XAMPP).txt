@@ -1,0 +1,16 @@
+pastekan file project ke partisi yang ada data xampp , variabel partisi(x) / bisa diganti dengan partisi c:\ atau d:\
+x:\xampp\htdocs\web-bank-sampah
+jalankan "apache" & "mysql" di control panel xampp
+lalu buka shell untuk buat database
+ketik "mysql -u root;" lalu enter untuk masuk sebagai admin
+ketik "create database bank_sampah;" lalu enter
+ketik "use bank_sampah;" lalu enter
+lalu buka file bank_sampah.sql di path web-bank-sampah\database\bank_sampah.sql lalu salin semua
+lalu pastekan di shell cmd xampp untuk membuat isi databasenya
+setelah itu keluar dari admin dengan ketik "exit;"
+lalu kalian buka folder database\seed, copy path nya pada shell cmd xampp
+sebelum paste pastikan ketik "cd (lalu paste)" > "cd x:\...xampp\htdocs\web-bank-sampah\database\seed" lalu enter
+setelah itu ketik "php seed_admin.php" lalu enter, untuk membuat akun admin default lalu simpan pada notepad akun adminnya
+ketik "php seed_waste_types.php" lalu enter
+setelah itu ketik "cd x:\...xampp\htdocs\web-bank-sampah\public" lalu enter
+lalu ketik "php -S localhost:8000" untuk menjalankan server
